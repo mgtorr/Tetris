@@ -1,0 +1,11 @@
+{
+  "name": "Tetris Kids",
+  "short_name": "Tetris",
+  "icons": [
+    {"src": "icon_192.png", "sizes": "192x192"},
+    {"src": "icon_512.png", "sizes": "512x512"}
+  ],
+  "theme_color": "#667eea",
+  "background_color": "#667eea",
+  "display": "standalone"
+}
